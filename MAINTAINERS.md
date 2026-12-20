@@ -30,4 +30,4 @@ Publish aggregate outcomes only when measured and authorised. Do not publish per
 
 Follow the proposed [roadmap](ROADMAP.md) and [rights review](RIGHTS.md). Before inviting wider code reuse, obtain owner approval for the precise components and terms of release.
 
-The repository currently has no blanket open-source licence. The aim of exploring reusable components is to support the engineering and education ecosystem without granting unintended rights over protected teaching materials.
+The repository has no blanket open-source licence. [Rubric Score](open-source/rubric-score/README.md) is a separately MIT-licensed, dependency-free component with synthetic examples and tests. Track its actual contributions and reuse; broader educational infrastructure remains subject to the rights review.

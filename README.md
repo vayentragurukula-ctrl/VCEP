@@ -28,7 +28,7 @@ The project has a working source implementation and an integration test suite. N
 - [Repository rights and content boundaries](RIGHTS.md) — current licensing status and proposed approach to reusable components.
 - [Maintenance and impact plan](MAINTAINERS.md) — proposed issue triage, quality checks and adoption evidence.
 
-The public repository is currently **source-visible**, not represented as an entirely open-source licensed project. The maintainers intend to evaluate individual reusable components for possible future open-source release, subject to a rights and dependency review. Existing curriculum, private learner records and third-party materials are not part of that proposed release. See [RIGHTS.md](RIGHTS.md).
+The public repository contains one explicitly open-source component: **[Rubric Score](open-source/rubric-score/README.md)**, a dependency-free, MIT-licensed educational scoring utility with synthetic examples and automated tests. The licence applies only to that new standalone directory. The wider project is source-visible and is not offered under a blanket open-source licence. Existing curriculum, private learner records, branding and third-party materials are outside this release. See [RIGHTS.md](RIGHTS.md).
 
 ## Local development and validation
 
