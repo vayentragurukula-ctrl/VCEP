@@ -12,7 +12,11 @@ This is a proposed priority sequence for maintainer review, not a promise of fea
 | Months 4–6 | Reusable educational tooling | If approved after rights review, publish a narrowly scoped, separately licensed component with synthetic examples, install instructions and tests |
 | Months 4–6 | Evidence and maintenance | Document genuine pilot results, issue response and fixes; report limitations and measured adoption only where consent and records support them |
 
-## Candidate reusable components (not yet approved for release)
+## Released reusable component
+
+[Rubric Score](open-source/rubric-score/README.md) is a standalone, separately MIT-licensed educational scoring utility with synthetic examples. Its independent test suite is documented in the component directory. This release does not change the assessed VCEP workflow.
+
+## Additional candidate reusable components (not yet approved for release)
 
 - Generic worksheet validation and export utilities using invented sample data.
 - Accessible assessment and rubric UI primitives independent of curriculum.

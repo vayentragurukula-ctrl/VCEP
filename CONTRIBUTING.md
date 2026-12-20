@@ -6,7 +6,7 @@ VCEP is intended to help commerce students learn through practical, case-based w
 
 1. Read [README.md](README.md), [START_HERE.md](START_HERE.md) and [RIGHTS.md](RIGHTS.md).
 2. Search existing [issues](https://github.com/vayentragurukula-ctrl/VCEP/issues) before reporting a problem.
-3. For a feature or code contribution, first discuss its scope and applicable contribution/licensing terms with the maintainer. The repository is public but does not yet have a blanket open-source licence.
+3. For a feature or code contribution, first discuss its scope and applicable contribution/licensing terms with the maintainer. The repository is public but has no blanket open-source licence. [Rubric Score](open-source/rubric-score/README.md) is separately MIT-licensed; keep contributions to that module in its directory and use synthetic fixtures.
 4. Keep proposals small, independently reviewable and focused on a measurable problem.
 
 Useful feedback areas include setup documentation, keyboard accessibility, readability, low-spec-device performance, reproducible bugs, worksheet export reliability and test coverage. Do not submit proprietary curriculum, unauthorised third-party materials or live learner records.
