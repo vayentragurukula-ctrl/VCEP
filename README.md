@@ -1,4 +1,54 @@
-# VCEP Commerce WorkLab — PRD implementation
+# VCEP Commerce WorkLab
+
+**Practical corporate experience for commerce students.**
+
+VCEP (Corporate Experience Program) is an educational technology project by Vayentra Ventures that aims to bridge the gap between classroom commerce education and practical business work. Its intended audience includes B.Com and BBA students, faculty members and colleges, including institutions with limited access to specialised learning technology.
+
+The workspace brings case-based activities, guided worksheets, evidence-based submissions and faculty assessment into a single learning experience.
+
+## Project at a glance
+
+| Area | Current implementation |
+| --- | --- |
+| Learning design | 24 connected case-based sessions, practice activities and downloadable worksheets |
+| Student workflow | Practice, draft, submit, receive feedback and revise |
+| Faculty workflow | Cohort-scoped review, rubric grading and feedback |
+| Access | Role-based access and roster-managed enrolment; visitor practice |
+| Technology | TypeScript, React, Next-style routing, Cloudflare Workers, D1 and R2 |
+| Project stage | Working pilot implementation; institutional production-readiness checks remain outstanding |
+
+The project has a working source implementation and an integration test suite. No institution count, usage figure, accessibility certification or production-scale performance claim is made here without measured evidence. See the existing implementation notes below for the current limitations.
+
+## Developer and maintainer resources
+
+- [Developer handover and local setup](START_HERE.md) — prerequisites, architecture, commands and hosting boundaries.
+- [Contribution guidance](CONTRIBUTING.md) — reporting bugs and proposing improvements safely.
+- [Development roadmap](ROADMAP.md) — proposed milestones and measurable acceptance criteria.
+- [Security reporting](SECURITY.md) — how to report vulnerabilities without exposing student data.
+- [Repository rights and content boundaries](RIGHTS.md) — current licensing status and proposed approach to reusable components.
+- [Maintenance and impact plan](MAINTAINERS.md) — proposed issue triage, quality checks and adoption evidence.
+
+The public repository is currently **source-visible**, not represented as an entirely open-source licensed project. The maintainers intend to evaluate individual reusable components for possible future open-source release, subject to a rights and dependency review. Existing curriculum, private learner records and third-party materials are not part of that proposed release. See [RIGHTS.md](RIGHTS.md).
+
+## Local development and validation
+
+Start with [START_HERE.md](START_HERE.md). The current default-branch snapshot specifies Node.js 22.13 or later and pnpm 11.25.0. Use isolated local storage and synthetic fixtures only. The local identity simulation is **not** production authentication.
+
+The documented checks are:
+
+```sh
+pnpm install --frozen-lockfile
+pnpm exec tsc --noEmit
+pnpm lint
+pnpm build
+node tests/workflow.mjs
+```
+
+These commands describe the existing developer workflow; this documentation update does not claim a fresh test run or a production deployment.
+
+---
+
+## Existing implementation and operational handover (September 2026 source snapshot)
 
 An upgrade of the existing 24-session student workbook into a college-managed learning workspace. Existing project identity, public audience, case content and downloadable student resources are preserved. Faculty answer keys are not included in public assets.
 
